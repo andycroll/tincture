@@ -161,6 +161,10 @@ background.contrast_colour
 
 `Tincture::InvalidColour` is the same class as `Tincture::InvalidColor`.
 
+## Versioning
+
+This gem follows [Semantic Versioning](https://semver.org). Only the latest release gets fixes, including security fixes.
+
 ## Development
 
 ```sh
